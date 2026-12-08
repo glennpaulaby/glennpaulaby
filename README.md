@@ -1,47 +1,45 @@
-<!--#### Hello there 👋--->
+![Hello there](https://user-images.githubusercontent.com/91583403/218317219-c86bb9db-247b-44a9-a632-9217e36b3731.gif)
 
-![hello there](https://user-images.githubusercontent.com/91583403/218317219-c86bb9db-247b-44a9-a632-9217e36b3731.gif)
+## Hey there, I'm Glenn.
 
+`AI Engineering` · `Computer Vision` · `Cinema`
 
+Currently pursuing my Master's in **Artificial Intelligence
+Engineering at Universität Passau, Germany.**
 
-<!--
-**glennpaulaby/glennpaulaby** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Interested in building intelligent systems, exploring data
+and telling stories through visual media.
 
-Here are some ideas to get you started:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-252525?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/glenn-paul-aby-77687a1ba/)
+[![Portfolio](https://img.shields.io/badge/Technical_Portfolio-252525?style=flat-square&logo=github&logoColor=white)](https://glennpaulaby.github.io/github-portfolio/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
 
- ## Welcome to my GitHub 🙇 
+### 💻 The technical side
 
-#### Socials 📡
+Machine Learning · Computer Vision · Data Science · AI Engineering
 
+[![Tech Stack](https://skillicons.dev/icons?i=python,cpp,mysql,pytorch,tensorflow,opencv,docker,git)](https://skillicons.dev)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/glenn-paul-aby-77687a1ba/) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/@glennpaulaby)
+**Research:** Active-BrainNet — Human-in-the-loop Active Learning
+for Brain Tumor Classification · CVIP 2025.
 
+---
 
+### 🎬 The creative side
 
+A cinephile, video editor and member of **Pro.Fil**,
+the Movie Club at Universität Passau.
 
- <!-- [![](https://visitcount.itsvg.in/api?id=glennpaulaby&icon=2&color=7)](https://visitcount.itsvg.in)-->
-<!--
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/nitin17082002" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="glennpaulaby" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/nitin17082002" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="glennpaulaby" height="30" width="40" /></a>
-<a href="https://instagram.com/nitinkumar17082002" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="nitinkumar17082002" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/nitin17082002" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="glennpaulaby" height="30" width="40" /></a>
+Away from code, you'll usually find me watching films,
+editing videos or working on something visual.
+
+[![YouTube](https://img.shields.io/badge/Pro.Fil_Films-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/playlist?list=PLYuuRQjipe3QVe7o8X_zAfX3rdyaG4I_m)
+[![Behance](https://img.shields.io/badge/Behance-1769FF?style=flat-square&logo=behance&logoColor=white)](https://www.behance.net/glennpaulaby)
+[![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=flat-square&logo=dribbble&logoColor=white)](https://dribbble.com/glennpaul)
+
+---
+
+<p align="center">
+  <i>Somewhere between algorithms and cinema.</i>
 </p>
--->
-<!--  
-#### 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=glennpaulaby&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=glennpaulaby&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=glennpaulaby&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
--->
