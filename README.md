@@ -19,7 +19,18 @@ and telling stories through visual media.
 
 Machine Learning · Computer Vision · Data Science · AI Engineering
 
-[![Tech Stack](https://skillicons.dev/icons?i=python,cpp,mysql,pytorch,tensorflow,opencv,docker,git)](https://skillicons.dev)
+[![Python](https://skillicons.dev/icons?i=python)](https://github.com/glennpaulaby/Music-Visualization)
+![C++](https://skillicons.dev/icons?i=cpp)
+![MySQL](https://skillicons.dev/icons?i=mysql)
+[![PyTorch](https://skillicons.dev/icons?i=pytorch)](https://github.com/glennpaulaby/new-ai-image-counter)
+![TensorFlow](https://skillicons.dev/icons?i=tensorflow)
+[![OpenCV](https://skillicons.dev/icons?i=opencv)](https://github.com/glennpaulaby/Body-Game-Gesture-Detection)
+![Docker](https://skillicons.dev/icons?i=docker)
+[![Git](https://skillicons.dev/icons?i=git)](https://github.com/glennpaulaby/new-ai-image-counter)
+[![JavaScript](https://skillicons.dev/icons?i=js)](https://github.com/glennpaulaby/AllViz-Materials-Science-Dashboard)
+[![Scikit-learn](https://skillicons.dev/icons?i=sklearn)](https://github.com/glennpaulaby/Body-Game-Gesture-Detection)
+
+*Heyy, these ain't just random logos! Click around to see what I've built with them. (A few are just skills for now.)*
 
 **Research:** Active-BrainNet — Human-in-the-loop Active Learning
 for Brain Tumor Classification · CVIP 2025.
